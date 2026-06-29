@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "497807145348",
+    "project_id": "jemboy-22b80",
+    "storage_bucket": "jemboy-22b80.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:497807145348:android:c57de99d49be3502c885d1",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDIwrTeboj2BrOiLUyvQ7by1V4eOGFsICM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
